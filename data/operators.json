@@ -953,7 +953,7 @@
         "Anti-Gadget",
         "Support"
       ],
-      "speed": 2
+      "speed": 3
     },
     "loadout": {
       "weapons": {
@@ -2536,8 +2536,9 @@
       "gadgets": {
         "primary": "Mag-NET System",
         "secondary": [
-          "IMPACT",
-          "BEEPER"
+          "SHIELD",
+          "BEEPER",
+          "C4"
         ]
       }
     },
