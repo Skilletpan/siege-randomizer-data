@@ -35,7 +35,9 @@
           "levels": {
             "bans": true,
             "enabled": [
-              "CALYPSO",
+              "KANAL",
+              "THEMEPARK",
+              "VILLA",
               "OREGON",
               "CLUBHOUSE",
               "CONSULATE",
@@ -43,12 +45,10 @@
               "CHALET",
               "KAFE",
               "BORDER",
-              "COASTLINE",
               "FORTRESS",
-              "OUTBACK",
-              "EMERALD",
               "LABS",
-              "LAIR"
+              "LAIR",
+              "CALYPSO"
             ]
           },
           "operators": {
@@ -123,6 +123,34 @@
               "LABS",
               "LAIR",
               "ALPHA"
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "Arcade",
+    "playlists": {
+      "DUEL": {
+        "name": "1v1",
+        "settings": {
+          "levels": {
+            "enabled": [
+              "OREGON",
+              "CLUBHOUSE",
+              "COASTLINE",
+              "CONSULATE",
+              "OUTBACK"
+            ]
+          },
+          "operators": {
+            "attrition": true,
+            "disabled": [
+              "MONTAGNE",
+              "BLITZ",
+              "BLACKBEARD",
+              "CLASH"
             ]
           }
         }
